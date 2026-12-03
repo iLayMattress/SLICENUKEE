@@ -18,3 +18,13 @@ And if it doesn't work fuck. I'm sorry bro. I have no clue.
 ok have funn!!!
 
 Also if this fl or whatever daw for whatever reason decides to not read ts as a plugin or whatever try disabling “smart app control” in windows security.
+
+OHHHH SHIT MACOS IS HERE!!!!!!
+
+GUYS GUYS
+
+okok...
+
+
+so if you (and you probably definitely will) get the prompt that says that this is apple unapproved or whatever you should:
+try going to System Settings > Sercurity & Privacy > General and see if there's a dialog to run/open the command anyway. if that doesn't work, try opening the command in TextEdit, copying the text inside, and pasting it in Terminal to run it.
